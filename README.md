@@ -20,11 +20,11 @@ Children usually learn science by reading or listening, which is hard for young 
 1. Understand the life cycle: egg → chick → hen.
 2. Discover how hens differ in color, size, and breed.
 3. Explore how eggs come in different colors.
-# **Space Explorer**
+**Space Explorer**
 1. Discover that planets orbit the Sun.
 2. Compare planets by their size, color, and appearance.
 3. Understand that our solar system is part of the Milky Way galaxy.
-## **Ocean Explorer**
+**Ocean Explorer**
 1. Discover different marine animals and their characteristics.
 2. Explore ocean habitats, from shallow waters to the deep sea.
 3. Understand how sea creatures live and interact with their environment.
