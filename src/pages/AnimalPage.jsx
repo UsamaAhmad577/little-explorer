@@ -1,5 +1,6 @@
 
 import ModuleLayout from "../components/ModuleLayout";
+import AnimalScene from "../modules/animal/animalscene";
 
 function AnimalPage() {
   return (
@@ -8,10 +9,7 @@ function AnimalPage() {
         <h1>Welcome to Animal World!</h1>
         <p>Let's discover the amazing life of a hen.</p>
 
-        <div className="placeholder-scene">
-          🐔 🥚 🐣
-          <p>Your 3D Animal Scene Will Appear Here</p>
-        </div>
+        <AnimalScene />
       </div>
     </ModuleLayout>
   );
