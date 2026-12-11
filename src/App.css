@@ -154,3 +154,45 @@
     font-size: 2rem;
   }
 }
+
+/*here is scene.jsx css code */
+.scene-loading {
+  width: 220px;
+  padding: 25px;
+  border-radius: 20px;
+  background: white;
+  text-align: center;
+  color: #334155;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.12);
+}
+
+.loading-mascot {
+  font-size: 55px;
+  margin-bottom: 10px;
+}
+
+.scene-loading h3 {
+  margin: 5px 0;
+  color: #3978b9;
+}
+
+.scene-loading p {
+  font-size: 13px;
+  margin: 8px 0 15px;
+}
+
+.loading-spinner {
+  width: 25px;
+  height: 25px;
+  margin: auto;
+  border: 4px solid #dbeafe;
+  border-top-color: #3978b9;
+  border-radius: 50%;
+  animation: loading-spin 0.8s linear infinite;
+}
+
+@keyframes loading-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
